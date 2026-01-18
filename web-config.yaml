@@ -1,0 +1,15 @@
+tls_server_config:
+  windows_certificate_filter:
+    server:
+      system_store: LocalMachine
+      store: My
+      issuer_common_names:
+        - <issuer_common_names>
+      template_id:
+        - <cert template_id>
+      refresh_interval: <time duration, e.g. 10m, 24h>
+    client:
+      issuer_common_names:
+        - <issuer_common_names>
+  client_auth_type: <client authentication type, default value is NoClientCert>
+  client_ca_file: <path_to_ca_file>

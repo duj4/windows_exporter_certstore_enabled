@@ -2,6 +2,8 @@
 
 This repository hosts prebuilt Windows Exporter binaries only (no source code), intended for internal testing and validation.
 
+Refer to web-config.yaml for example configuraiton.
+
 # Overview
 
 The binary published here are custom builds with:
